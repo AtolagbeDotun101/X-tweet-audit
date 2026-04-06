@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file to config.json and fill in your real values.",
+
+  "archivePath": "/path/to/your/twitter-archive/data/tweet.js",
+
+  "geminiApiKey": "YOUR_GEMINI_API_KEY_HERE",
+
+  "twitterUsername": "your_x_username",
+
+  "outputCsvPath": "flagged_tweets.csv",
+
+  "batchSize": 10,
+
+  "criteria": {
+    "forbiddenWords": ["crypto", "NFT", "hustle grind", "to the moon"],
+
+    "professionalCheck": true,
+
+    "tone": "respectful and thoughtful",
+
+    "excludePolitics": false,
+
+    "additionalInstructions": "Also flag tweets where I'm complaining about minor inconveniences."
+  }
+}

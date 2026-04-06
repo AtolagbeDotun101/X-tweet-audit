@@ -1,0 +1,24 @@
+# Maven build output
+target/
+
+# Your personal config (contains API key — never commit this)
+config.json
+
+# Twitter/X archive files (can be large — never commit these)
+*.zip
+data/
+twitter-archive/
+
+# The output CSV (contains tweet URLs — personal data)
+flagged_tweets.csv
+*.csv
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
